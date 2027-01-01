@@ -6,7 +6,7 @@
 **A curated list of research on LLM agents that learn from their own task-execution trajectories:<br>how experience is formed, organized, utilized, and maintained.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-271-blue?style=flat-square)](#contents)
+[![Papers](https://img.shields.io/badge/papers-272-blue?style=flat-square)](#contents)
 [![Paper](https://img.shields.io/badge/paper-Preprints.org-red?style=flat-square)](https://www.preprints.org/manuscript/202610.0937)
 [![Website](https://img.shields.io/badge/website-survey%20overview-8A2BE2?style=flat-square)](https://xiaohuiyan.github.io/awesome-experience-driven-agents/)
 [![Cite](https://img.shields.io/badge/cite-BibTeX-orange?style=flat-square)](#citation)
@@ -17,7 +17,7 @@
 
 </div>
 
-This list accompanies our survey **_From Trajectories to Experience: A Survey of Experience-Driven LLM Agents_** ([preprint](https://www.preprints.org/manuscript/202610.0937)). It covers the 271 works reviewed in the survey, 69 of which have public code, organized by the survey's taxonomy.
+This list accompanies our survey **_From Trajectories to Experience: A Survey of Experience-Driven LLM Agents_** ([preprint](https://www.preprints.org/manuscript/202610.0937)). It covers the 272 works reviewed in the survey, 69 of which have public code, organized by the survey's taxonomy.
 
 > LLM agents record in their trajectories which strategies failed and how they recovered, yet an agent that resolves a problem in one episode may repeat the same diagnostic detour in the next.
 > Work on reflection, agent memory, workflow learning, and skill acquisition addresses this gap under different names.
@@ -148,6 +148,7 @@ Selecting or deriving candidate experience from task-execution trajectories and 
 
 *Lessons, insights, rules, and guidelines abstracted through reflection, trajectory comparison, and cross-trajectory generalization.*
 
+- **MixUA** · [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) · *arXiv 2026*<br><sub>Distills user-agent trajectories into lessons and scopes each to a user-agent pair, user, agent, or everyone, by whom it benefits and what it may disclose.</sub>
 - **EMG** · [Experience Memory Graph: One-Shot Error Correction for Agents](https://arxiv.org/abs/2607.13884) · *arXiv 2026*<br><sub>Experience Memory Graph: matches decision graphs across tasks and verbalizes shared subgraphs as cross-task insights.</sub>
 - **EDV** · [Escaping the Self-Confirmation Trap: An Execute-Distill-Verify Paradigm for Agentic Experience Learning](https://arxiv.org/abs/2606.24428) · *arXiv 2026*<br><sub>Execute–distill–verify: heterogeneous agents attempt a task and a separate distiller integrates their trajectories into lessons.</sub>
 - **MemCollab** · [Cross-Model Memory Collaboration via Contrastive Trajectory Distillation](https://arxiv.org/abs/2603.23234) · *arXiv 2026*<br><sub>Contrasts different backbone models' trajectories on the same task to distill transferable reasoning constraints.</sub>
@@ -279,6 +280,7 @@ Applying experience to current decisions: when to seek it, which to use, how to 
 
 *Retrieval, reranking and filtering, and allocation of experience across multiple agents.*
 
+- **MixUA** · [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) · *arXiv 2026*<br><sub>Distills user-agent trajectories into lessons and scopes each to a user-agent pair, user, agent, or everyone, by whom it benefits and what it may disclose.</sub>
 - **RoMeRL** · [Balancing Feedback Coverage and the Memory-Reward Trap in Self-Evolving Agent Memory via Reduced-Order Utility States](https://arxiv.org/abs/2608.02508) · *arXiv 2026* · [code](https://github.com/YOUNG-fnxm/RoMeRL) ![](https://img.shields.io/github/stars/YOUNG-fnxm/RoMeRL?style=flat-square&label=%E2%AD%90&color=lightgrey)<br><sub>Reduced-order utility states to balance feedback coverage and avoid the memory-reward trap.</sub>
 - **AMD** · [Agent Memory Distillation: Empowering Small LLM Agents with Hierarchical Teacher Memory](https://arxiv.org/abs/2608.07169) · *arXiv 2026* · [code](https://github.com/taeilkim2465/agentic_memory_distillation) ![](https://img.shields.io/github/stars/taeilkim2465/agentic_memory_distillation?style=flat-square&label=%E2%AD%90&color=lightgrey)<br><sub>Teacher-built hierarchical memory for small agents; error-triggered retrieval of function-specific hints.</sub>
 - **SkillLens** · [Adaptive Multi-Granularity Skill Reuse for Cost-Efficient LLM Agents](https://arxiv.org/abs/2605.08386) · *arXiv 2026*<br><sub>Multi-granularity skill reuse with a verifier that accepts, decomposes, rewrites, or skips partially relevant skills.</sub>

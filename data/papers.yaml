@@ -2600,6 +2600,19 @@
   - maintenance.admission
   note: Persists verifier signals for memory governance; unverified entries stay provisional.
 
+- id: wang2026mixua
+  name: MixUA
+  title: 'Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction'
+  authors: Wang et al.
+  venue: arXiv 2026
+  year: 2026
+  date: 2026-11
+  paper: https://arxiv.org/abs/2611.10439
+  categories:
+  - formation.semantic
+  - utilization.selection
+  note: Distills user-agent trajectories into lessons and scopes each to a user-agent pair, user, agent, or everyone, by whom it benefits and what it may disclose.
+
 - id: wang2026skillx
   name: SkillX
   title: 'SkillX: Automatically Constructing Skill Knowledge Bases for Agents'
